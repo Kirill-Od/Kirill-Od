@@ -1,6 +1,6 @@
 # Hi, I'm Kirill 👋
 
-### Senior Product Engineer · Go · React / TypeScript · AI
+### Senior Product Engineer · Shopify · Shopify Plus development · Go · React / TypeScript · AI
 
 I take an ambiguous business problem and ship the whole system: product logic, architecture, backend, frontend, and the hardware at the end when the product needs it.
 
@@ -37,5 +37,5 @@ I take an ambiguous business problem and ship the whole system: product logic, a
 
 ---
 
-Open to remote Senior Product Engineer and Founding Engineer roles, and to Shopify engineering contracts.<br>
+Open to remote Senior Product Engineer and Founding Engineer roles, and to Shopify and Shopify Plus development contracts.<br>
 [LinkedIn](https://www.linkedin.com/in/kirill-odeian) · [Email](mailto:idev.odeon@gmail.com) · [Telegram](https://t.me/Kirill_Odeon)
